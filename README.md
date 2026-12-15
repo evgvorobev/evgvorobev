@@ -11,7 +11,7 @@
 
 ## Что посмотреть в первую очередь
 
-### 1. [pc-diag](https://github.com/progerman666/pc-diag) — диагностика Windows за минуту
+### 1. [pc-diag](https://github.com/evgvorobev/pc-diag) — диагностика Windows за минуту
 
 Портативная утилита (exe, офлайн, read-only): SMART-здоровье дисков,
 Event Log, сеть, службы, топ процессов — один отчёт с выводами «что не так
@@ -24,7 +24,7 @@ Event Log, сеть, службы, топ процессов — один отч
   тегу, опциональное LLM-объяснение находок (локальная Ollama / Anthropic)
 - **Реальный пользователь:** использую сам в выездной диагностике
 
-### 2. [telegram-bot-dwh](https://github.com/progerman666/telegram-bot-dwh) — ETL-пайплайн и мини-DWH
+### 2. [telegram-bot-dwh](https://github.com/evgvorobev/telegram-bot-dwh) — ETL-пайплайн и мини-DWH
 
 Заявки из Telegram-бота превращаются в аналитические витрины:
 Python ETL → Greenplum → dbt → Airflow.
@@ -33,12 +33,12 @@ Python ETL → Greenplum → dbt → Airflow.
 - dbt-тесты качества данных, слои DWH (staging → marts), в разработке —
   text-to-SQL copilot на локальной LLM с валидацией и safe-executor
 
-### 3. [url-shortener](https://github.com/progerman666/url-shortener) — сервис коротких ссылок на Go
+### 3. [url-shortener](https://github.com/evgvorobev/url-shortener) — сервис коротких ссылок на Go
 
 REST API + Postgres + Docker Compose: клики пишутся асинхронно
 (каналы + воркер, батчами), graceful shutdown, тесты.
 
-**Ещё в профиле:** [market-sniper](https://github.com/progerman666/market-sniper) —
+**Ещё в профиле:** [market-sniper](https://github.com/evgvorobev/market-sniper) —
 браузерное расширение MV3 для продавцов Яндекс Маркета (оценка прибыли
 товара прямо на карточке) + сайт с калькулятором прибыли, PHP API и
 Cloudflare Worker для платежей и лицензий.
